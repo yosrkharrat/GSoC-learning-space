@@ -61,8 +61,12 @@ It needs `mesa[viz]` and `pytest`. I used Mesa 4.0.0a4.dev (commit 5f12b215).
 
 ## What I learned
 
-To be added.
+Something that works for one person can stop working when everyone does it. There are enough seats over the day, but not at the hour everyone wants.
+
+The biggest weakness is that people here can go out at any hour. Real people have work, classes and lunch breaks, so many of them can't come one hour earlier. A better version would give people different free hours, and ask who ends up without a seat.
+
+A model also gives back what you put in. People never go back to a later hour unless `drift_back` is used, so the average hour has to fall.
 
 ## AI use
 
-The main rule is my idea: a full place looks good, so people come earlier next time, and keep doing it because it works. Claude helped me turn it into a model, and wrote the code, the tests, the experiments and the first draft of this README.
+The main rule is my idea: a full place looks good, so people come earlier next time, and keep doing it because it works. Claude helped me turn it into a model, and wrote the code, the tests, the experiments and this README. The point about working hours is mine. Claude wrote "What I learned" from our discussions.

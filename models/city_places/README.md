@@ -44,8 +44,10 @@ It needs `mesa`, `matplotlib` and `pytest`. I used Mesa 4.0.0a4.dev (commit 5f12
 
 ## What I learned
 
-To be added.
+I ran the model again without habit (`habit=0`, 100 days, same city). With `copying=1.5`, the top 3 went from 45% to 73% of the visits. Without copying, habit changed nothing. So a setting can matter a lot in one situation and not at all in another.
+
+The first explanation of this result was wrong: it said that habit protects small places. Running the city for longer showed that habit mostly slows the winners down.
 
 ## AI use
 
-Claude proposed the question and the rules, and wrote the code, the experiments and the first draft of this README. I picked the question.
+Claude proposed the question and the rules, and wrote the code, the experiments and this README. I picked the question and ran the test without habit. Claude wrote "What I learned" from our discussions.

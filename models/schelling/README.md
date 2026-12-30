@@ -35,8 +35,10 @@ It needs `mesa` and `matplotlib`. I used Mesa 4.0.0a3.dev. The model also runs o
 
 ## What I learned
 
-To be added.
+Nobody in this model wants separate neighbourhoods, and they appear anyway. So the result for the group can be very different from what each person wants.
+
+It also showed me that a rule can stop working when it is pushed too far: when people are too picky, nobody settles.
 
 ## AI use
 
-Claude wrote the code, the experiments and the first draft of this README.
+Claude wrote the code, the experiments and this README, including the text under "What I learned".
